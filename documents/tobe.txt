@@ -1,0 +1,10 @@
+Finalized 
+Story list right panel - show points 
+Reset point functionality 
+Color change for finalised story 
+
+Sum points in stort detail page 
+
+Import 
+Packaging 
+AWS - research

@@ -1,0 +1,12 @@
+# Local Oracle exports, backups, and import/export parameter files
+/exports/
+/dumps/
+/backups/
+*.dmp
+*.dump
+*.exp
+*.par
+
+# SQL client output files
+*.lst
+*.out

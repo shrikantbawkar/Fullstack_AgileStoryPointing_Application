@@ -1,0 +1,9 @@
+keytool -genkeypair -alias agilestorypointingjwt -keyalg RSA -keypass agilestorypointingjwt -keystore agilestorypointingjwt.jks -storepass agilestorypointingjwt
+
+
+
+keytool -importkeystore -srckeystore agilestorypointingjwt.jks -destkeystore agilestorypointingjwt.jks -deststoretype pkcs12
+
+
+
+keytool -list -rfc --keystore agilestorypointingjwt.jks | openssl x509 -inform pem -pubkey

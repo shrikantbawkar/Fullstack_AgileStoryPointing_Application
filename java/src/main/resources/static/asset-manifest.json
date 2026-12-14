@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.733adaab.chunk.css",
+    "main.js": "/static/js/main.33d282ea.chunk.js",
+    "runtime-main.js": "/static/js/runtime-main.0f019516.js",
+    "static/css/2.635b92cb.chunk.css": "/static/css/2.635b92cb.chunk.css",
+    "static/js/2.65f982ae.chunk.js": "/static/js/2.65f982ae.chunk.js",
+    "index.html": "/index.html",
+    "static/js/2.65f982ae.chunk.js.LICENSE.txt": "/static/js/2.65f982ae.chunk.js.LICENSE.txt",
+    "static/media/primereact.min.css": "/static/media/color.6441e63a.png",
+    "static/media/logo.103b5fa1.svg": "/static/media/logo.103b5fa1.svg",
+    "static/media/primeicons.css": "/static/media/primeicons.e61f3495.woff"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.0f019516.js",
+    "static/css/2.635b92cb.chunk.css",
+    "static/js/2.65f982ae.chunk.js",
+    "static/css/main.733adaab.chunk.css",
+    "static/js/main.33d282ea.chunk.js"
+  ]
+}

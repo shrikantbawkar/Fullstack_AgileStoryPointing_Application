@@ -1,0 +1,145 @@
+.pointing-container .box {
+    background-color: #689f38;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 1px -1px rgba(0,0,0,.2), 0 1px 1px 0 rgba(0,0,0,.14), 0 1px 3px 0 rgba(0,0,0,.12);
+}
+
+.pointing-container .story-desc-container {
+    width: calc(100% - 520px);
+    white-space: pre-line;
+    background-color: #eff3ec;
+    text-align: left;
+    padding: 5px;
+    border-radius: 4px;
+    height: 55px;
+    overflow-y: auto;
+    box-shadow: 0 2px 1px -1px rgba(0,0,0,.2), 0 1px 1px 0 rgba(0,0,0,.14), 0 1px 3px 0 rgba(0,0,0,.12);
+    top: 5px;
+    position: relative;
+}
+
+.pointing-participants-container .box {
+    background-color: #edb928;
+    padding: 30px 10px;
+    height: 140px;
+    min-width: 100px;
+}
+
+.pointing-participants-container .point-holder {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pointing-participants-container .participant-name-holder {
+    height: 50px;
+    overflow-y: auto;
+}
+
+.pointing-participants-container .delete-participant {
+    position: absolute;
+    top: 12px;
+    cursor: pointer;
+}
+
+.pointing-participants-container .not-point-holder {
+    font-size: 10px;
+}
+
+.pointing-container {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 8px;
+}
+.pointing-header {
+    position: relative;
+    z-index: 9;
+    padding: 0;
+}
+.pointing-participants-container {
+    position: absolute;
+    top: 100px;
+    height: calc(100% - 170px);
+    overflow-y: auto;
+}
+.pointing-wrapper {
+    position: absolute;
+    top: 70px;
+    height: calc(100% - 70px);
+}
+.pointing-cards-container {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+.story-wrapper {
+    position: absolute;
+    right: 0;
+    top: 70px;
+    height: calc(100% - 70px);
+}
+.story-holder {
+    position: absolute;
+    top: 50px;
+    padding: 2px 10px;
+    height: calc(100% - 105px);
+    overflow-y: auto;
+    width: 100%;
+    left: 0;
+}
+.create-story-holder {
+    position: absolute;
+    bottom: 10px;
+    left: 50px;
+}
+.pointing-story-default {
+    background-color: #b7b7b7;
+    padding: 10px 5px;
+    margin: 5px 0px;
+    text-align: left;
+    min-height: 40px;
+}
+.pointing-story-selected {
+    background-color: #edb928;
+    padding: 10px 5px;
+    margin: 5px 0px;
+    text-align: left;
+    min-height: 40px;
+}
+.pointing-story-name {
+    white-space: nowrap;
+    width: 65%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+}
+.pointing-story-point {
+    float: right;
+    display: inline-block;
+}
+.point-selected {
+    position: relative;
+    bottom: 40px;
+}
+.pointing-container .box-stretched {
+    height: 100%;
+}
+
+.pointing-container .vertical-container {
+    margin: 0;
+    height: 200px;
+    background: #689f38;
+    border-radius: 4px;
+}
+
+.pointing-container .nested-grid .p-col-4 {
+    padding-bottom: 1rem;
+}
+
+.pointing-container p {
+    margin: 0;
+}

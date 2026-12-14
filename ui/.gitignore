@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules/
+
+# Build and test output
+/build/
+/coverage/
+
+# Tool caches and logs
+/.eslintcache
+/debug.log
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
